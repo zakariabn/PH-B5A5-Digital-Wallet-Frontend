@@ -57,6 +57,11 @@ const formSchema = z
     path: ["confirmPassword"],
   });
 
+const registerUserOptions = [
+  { label: "Personal", value: roles.personal },
+  { label: "Agent", value: roles.agent },
+];
+
 export default function RegistrationForm() {
   const [isLoading, setIsLoading] = useState(false);
   const [userTypeValue, setUserTypeValue] = useState("");
@@ -229,6 +234,7 @@ export default function RegistrationForm() {
 
       {/* user type selector */}
       <GroupSwitch
+        options={registerUserOptions}
         onChange={setUserTypeValue}
         errorMessage={
           formState.errors.userType && formState.errors.userType.message

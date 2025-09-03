@@ -6,7 +6,6 @@ import {
   MapPin,
   Phone,
   Twitter,
-  Wallet,
 } from "lucide-react";
 
 const Footer = () => {
@@ -17,14 +16,9 @@ const Footer = () => {
         <div className='max-w-7xl mx-auto grid grid-cols-1 gap-8 lg:grid-cols-3 lg:gap-12 my-4'>
           {/* Brand section */}
           <div className='lg:col-span-2'>
-            <div className='flex items-center mb-6'>
-              <div className='w-10 h-10 bg-sky-600 rounded-lg flex items-center justify-center mr-3'>
-                <Wallet className='w-6 h-6 text-white' />
-              </div>
-              <span className='text-2xl font-bold text-gray-900'>
-                Digital Wallet
-              </span>
-            </div>
+            <h2 className='text-2xl font-bold text-gray-900 mb-4'>
+              Digital Wallet
+            </h2>
 
             <p className='text-gray-600 leading-relaxed max-w-lg mb-8'>
               <strong>The Digital Solution to Your Physical Wallet.</strong>

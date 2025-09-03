@@ -93,9 +93,9 @@ export default function MainNavigationBar() {
                   <Link
                     to={item.url}
                     className={cn(
-                      "text-muted-foreground px-1.5 font-medium",
+                      "text-muted-foreground font-medium px-4 py-1",
                       item.url === location.pathname &&
-                        "font-bold, text-destructive border-b-2 px-2 py-1 rounded-full"
+                        "font-bold, text-sky-600 border-b-2 rounded-full"
                     )}
                   >
                     {item.title}
